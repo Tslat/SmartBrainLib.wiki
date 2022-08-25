@@ -13,5 +13,9 @@ The more we can build up from the community, the more that will be available to 
 
 Note that custom implementations should follow the same style as the existing ones, so take a look at existing similar classes before submitting your PR.
 
+# Discussion
+Want to discuss SmartBrainLib? Have questions? Just wanna hang out?
+Jump into the [SmartBrainLib](https://discord.gg/Wk37XXgJN3), we'll be there
+
 # Donate
 If you feel so inclined, you can donate to Me (Tslat) and my efforts on SBL & other mods over at [Patreon](https://www.patreon.com/Tslat)
