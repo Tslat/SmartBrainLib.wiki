@@ -1,5 +1,8 @@
 SmartBrainLib is a library designed to expand and optimise the Brain system in Minecraft.
 
+**[CurseForge](https://www.curseforge.com/minecraft/mc-mods/smartbrainlib)** ---- **[Discord](https://discord.gg/Wk37XXgJN3)**
+
+
 ## Why?
 The Brain system in Minecraft is an incredibly useful and powerful AI system for Minecraft entities. It's functionally superior to the goal system in just about every way, and allows mod authors to combine much more complex entity behaviours without needing to store a slew of additional variables in the entity's class, and re-writing goals repeatedly to support niche uses.
 
