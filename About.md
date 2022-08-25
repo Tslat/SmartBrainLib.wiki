@@ -27,6 +27,7 @@ To resolve all these issues; SmartBrainLib (SBL) completely replaces the vanilla
 SBL is built on two main goals:
 1. Make it fast
 2. Make it usable
+
 With these two in mind, SBL has managed a significant performance increase over the vanilla brain system - to the point where conservative implementation of sensors and behaviours could make your entity run _more efficiently_ than an equivalent entity on the goals system. This, whilst simultaneously greatly increasing the usability, flexibility, and simplicity of the system as a whole.
 You no longer need entire new classes to handle your mob's AI - do it all in the entity class itself!
 
