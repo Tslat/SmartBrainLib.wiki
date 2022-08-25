@@ -1,8 +1,8 @@
 # Contents
 ***
-* [Home](https://github.com/Tslat/SmartBrainLib/wiki)
-* [About](https://github.com/Tslat/SmartBrainLib/wiki/About)
-* [Getting Started](https://github.com/Tslat/SmartBrainLib/wiki/Getting-Started)
+- [Home](https://github.com/Tslat/SmartBrainLib/wiki)
+- [About](https://github.com/Tslat/SmartBrainLib/wiki/About)
+- [Getting Started](https://github.com/Tslat/SmartBrainLib/wiki/Getting-Started)
 
 * Usage
   * [Making an Entity With SmartBrainLib](https://github.com/Tslat/SmartBrainLib/wiki/Making-an-Entity-With-SmartBrainLib)
