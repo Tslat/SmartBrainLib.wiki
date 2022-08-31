@@ -51,3 +51,5 @@ dependencies {
     ordering="NONE"
     side="SERVER"
 ```
+
+You should now be able to use SBL in your dev and compile your mod with it as a dependency!
