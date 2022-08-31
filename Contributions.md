@@ -5,6 +5,7 @@ Note that custom implementations should follow the same style as the existing on
 ## Contents
 * [Code Style](https://github.com/Tslat/SmartBrainLib/wiki/Contributions#code-style)
 * [New Behaviours](https://github.com/Tslat/SmartBrainLib/wiki/Contributions#new-behaviours)
+* [New Sensors](https://github.com/Tslat/SmartBrainLib/wiki/Contributions#new-sensors)
 
 ## Code Style
 **Line-ending curly braces**
