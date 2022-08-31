@@ -14,9 +14,8 @@ public static void method() {
 ```java
 public static boolean method() {
     if (myCheck()) {
-        if (myOtherCheck()) {
+        if (myOtherCheck())
             // Do thing
-        }
 
         return true;
     }
