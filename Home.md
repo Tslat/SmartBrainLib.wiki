@@ -1,4 +1,4 @@
-![logo](https://user-images.githubusercontent.com/7098525/187777700-d0b83a54-5c29-41da-b61f-cd27edd2e547.png)
+![sbl](https://user-images.githubusercontent.com/7098525/187777814-ed95f3bc-3f88-4af6-a3b3-fd1427c63d06.png)
 # SmartBrainLib
 
 A brain library for Minecraft mods, aimed at overhauling the brain system and significantly increasing its efficiency, usability, and extensibility
