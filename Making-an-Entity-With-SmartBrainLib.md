@@ -10,3 +10,19 @@ Firstly, we'll implement SmartBrainOwner on our entity:
 ```java
 public class MyMob extends LivingEntity implements SmartBrainOwner<MyMob>
 ```
+
+Then we'll need to return the SmartBrainProvider for our entity, functionally replacing the vanilla system:
+```java
+@Override
+protected Brain.Provider<?> brainProvider() {
+	return new SmartBrainProvider<>(this);
+}
+```
+
+And lastly, tick our brain so it can function. If you're extending Mob you can use customServerAiStep, otherwise use serverAiStep:
+```java
+@Override
+protected void customServerAiStep() {
+    tickBrain(this);
+}
+```
