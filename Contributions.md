@@ -4,7 +4,7 @@ Note that custom implementations should follow the same style as the existing on
 
 ## Code Style
 **4-space tabs/indents**
-```
+```java
 public static void method() {
     if (true) {
         // Do thing
@@ -13,14 +13,14 @@ public static void method() {
 ```
 
 **Line-ending curly braces**
-```
+```java
 public static void method() {
 
 }
 ```
 
 **Braceless single-line if statements**
-```
+```java
 public static void method() {
     if (myCheckHere())
         return;
@@ -35,7 +35,7 @@ public static void method() {
 ```
 
 **Early-return negative checks**
-```
+```java
 public static void healIfOnServer(Level level, LivingEntity entity) {
     if (level.isClientSide())
         return;
@@ -45,13 +45,13 @@ public static void healIfOnServer(Level level, LivingEntity entity) {
 ```
 
 **Use FastUtil collections**
-```
+```java
 List<Entity> entities = new ObjectArrayList();
 Int2ObjectOpenHashMap<Entity> entityIdMap = new Int2ObjectOpenHashMap();
 ```
 
 **Avoid streams**
-```
+```java
 List<LivingEntity> livingEntities = new ObjectArrayList();
 
 for (Entity entity : myEntityList()) {
