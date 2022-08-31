@@ -2,6 +2,10 @@ SBL is open to [pull requests](https://github.com/Tslat/SmartBrainLib/pulls) and
 
 Note that custom implementations should follow the same style as the existing ones, so take a look at existing similar classes before submitting your PR.
 
+## Contents
+* [Code Style](https://github.com/Tslat/SmartBrainLib/wiki/Contributions#code-style)
+* [New Behaviours](https://github.com/Tslat/SmartBrainLib/wiki/Contributions#new-behaviours)
+
 ## Code Style
 **Line-ending curly braces**
 ```java
@@ -65,7 +69,7 @@ for (Entity entity : myEntityList()) {
 }
 ```
 
-# New Behaviours
+## New Behaviours
 SBL tries to include as many generic behaviours as possible, so that users need to create as few custom behaviours as possible.
 To that end, it welcomes contributions of new behaviours, under the following requirements:
 
