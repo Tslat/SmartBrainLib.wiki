@@ -8,10 +8,7 @@ A brain library for Minecraft mods, aimed at overhauling the brain system and si
 See: [Getting Started](https://github.com/Tslat/SmartBrainLib/wiki/Getting-Started)
 
 # Contributions
-SBL is open to [pull requests](https://github.com/Tslat/SmartBrainLib/pulls) and always looking for contributions of custom behaviours, sensors, and memory types.
-The more we can build up from the community, the more that will be available to other users.
-
-Note that custom implementations should follow the same style as the existing ones, so take a look at existing similar classes before submitting your PR.
+See: [Contributions](https://github.com/Tslat/SmartBrainLib/wiki/Contributions)
 
 # Discussion
 Want to discuss SmartBrainLib? Have questions? Just wanna hang out?
