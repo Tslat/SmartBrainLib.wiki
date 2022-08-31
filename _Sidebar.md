@@ -3,6 +3,7 @@
 - [Home](https://github.com/Tslat/SmartBrainLib/wiki)
 - [About](https://github.com/Tslat/SmartBrainLib/wiki/About)
 - [Getting Started](https://github.com/Tslat/SmartBrainLib/wiki/Getting-Started)
+- [Contributions](https://github.com/Tslat/SmartBrainLib/wiki/Contributions)
 
 * Usage
   * [Making an Entity With SmartBrainLib](https://github.com/Tslat/SmartBrainLib/wiki/Making-an-Entity-With-SmartBrainLib)
