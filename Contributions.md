@@ -78,3 +78,11 @@ To that end, it welcomes contributions of new behaviours, under the following re
 3. The behaviour should, at a minimum, extend [ExtendedBehaviour](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/behaviour/ExtendedBehaviour.java), or one of its sub-classes.
 4. The behaviour class should be code-documented to explain what it does and any defaults for configurable settings. Configuration methods should be documented to explain what they are configuring. It is not required to document the actual functioning code of the behaviour.
 5. The behaviour should be placed into one of the sub-packages of the [api/core/behaviour/custom package](https://github.com/Tslat/SmartBrainLib/tree/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/behaviour/custom)
+
+## New Sensors
+1. The sensor should be generic enough that it is viably useful for more than one entity.
+2. The sensor should be designed to fill one function only.
+3. The sensor should not perform any actions on the entity besides settings/clearing/checking memories.
+4. The sensor should, at a minimum, extend [ExtendedSensor](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/sensor/ExtendedSensor.java), or one of its sub-classes.
+5. The sensor class should be code-documented to explain what it does and any defaults for configurable settings. Configuration methods should be documented to explain what they are configuring. It is not required to document the actual functioning code of the sensor.
+6. The sensor should be placed into the [api/core/sensor/custom package](https://github.com/Tslat/SmartBrainLib/tree/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/sensor/custom)
