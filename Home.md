@@ -5,7 +5,7 @@ A brain library for Minecraft mods, aimed at overhauling the brain system and si
 ***
 
 # Installation
-See: Getting Started
+See: [Getting Started](https://github.com/Tslat/SmartBrainLib/wiki/Getting-Started)
 
 # Contributions
 SBL is open to [pull requests](https://github.com/Tslat/SmartBrainLib/pulls) and always looking for contributions of custom behaviours, sensors, and memory types.
