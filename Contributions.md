@@ -3,19 +3,25 @@ SBL is open to [pull requests](https://github.com/Tslat/SmartBrainLib/pulls) and
 Note that custom implementations should follow the same style as the existing ones, so take a look at existing similar classes before submitting your PR.
 
 ## Code Style
-**4-space tabs/indents**
-```java
-public static void method() {
-    if (true) {
-        // Do thing
-    }
-}
-```
-
 **Line-ending curly braces**
 ```java
 public static void method() {
 
+}
+```
+
+**4-space tabs/indents**
+```java
+public static boolean method() {
+    if (myCheck()) {
+        if (myOtherCheck()) {
+            // Do thing
+        }
+
+        return true;
+    }
+
+    return false;
 }
 ```
 
