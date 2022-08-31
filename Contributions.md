@@ -15,7 +15,7 @@ public static void method() {
 public static boolean method() {
     if (myCheck()) {
         if (myOtherCheck())
-            // Do thing
+            doThing();
 
         return true;
     }
