@@ -90,3 +90,10 @@ To that end, it welcomes contributions of new sensors, under the following requi
 4. The sensor should, at a minimum, extend [ExtendedSensor](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/sensor/ExtendedSensor.java), or one of its sub-classes.
 5. The sensor class should be code-documented to explain what it does and any defaults for configurable settings. Configuration methods should be documented to explain what they are configuring. It is not required to document the actual functioning code of the sensor.
 6. The sensor should be placed into the [api/core/sensor/custom package](https://github.com/Tslat/SmartBrainLib/tree/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/sensor/custom)
+7. The sensor should be registered in [SBLSensors](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/registry/SBLSensors.java)
+
+## New Memory Types
+1. The memory module should be generic enough that it is viably useful for more than one entity.
+2. The memory module should be plainly named, and avoid using shortcut/contracted words.
+3. The memory module should not replace an existing suitable memory module present in MemoryModuleTypes or SBLMemoryTypes.
+2. The memory module should be registered in [SBLMemoryTypes](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/registry/SBLMemoryTypes.java)
