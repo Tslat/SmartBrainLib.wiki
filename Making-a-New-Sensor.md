@@ -14,7 +14,6 @@ Sensors have two components:
 ### The SensorType
 The SensorType is a factory method registered via `DeferredRegister` on the `SENSOR_TYPES` registry. See the [SBLSensors](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/registry/SBLSensors.java) registry for examples
 
-
 ### The Sensor Class
 The sensor class is the actual functional sensor your entity uses. Your entity is given an instance of it, which then performs the scanning operations.
 
@@ -28,7 +27,6 @@ public class InLavaSensor<E extends LivingEntity> extends PredicateSensor<E, E> 
     public InLavaSensor() { // Sensors should have a parameter-less constructor. Use functional methods to set additional variables
         super((entity2, entity) -> entity.isInLava()); // Set the predicate to use in the scan, in our case we'll check if the entity is in lava
     }
-
 
     @Override
     public List<MemoryModuleType<?>> memoriesUsed() {
