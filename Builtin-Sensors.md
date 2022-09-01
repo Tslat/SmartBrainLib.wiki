@@ -6,7 +6,7 @@ These are the base classes for SBL Sensors. These don't do anything on their own
 | Class Name | Description |
 | ------------- | ------------- |
 | ExtendedSensor | Base sensor class for all SBL Sensors. |
-| PredicateSensor | A sensor implementation that makes use of a predicate, in some way. |
+| PredicateSensor | A sensor implementation whose function utilises a predicate, in some way. |
 | EntityFilteringSensor | A sensor that sets memories based on the contents of the `NEAREST_VISIBLE_LIVING_ENTITIES` memory contents. |
 
 ## Vanilla Sensor Replications
