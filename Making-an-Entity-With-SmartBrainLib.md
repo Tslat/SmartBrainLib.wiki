@@ -11,12 +11,12 @@ Here's a couple examples of entities using SmartBrainLib:
 * [SBLSkeleton](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/example/SBLSkeleton.java) - A faithful recreation of the vanilla Skeleton, using SmartBrainLib
 
 ## Setup
-Firstly, we'll implement `SmartBrainOwner `on our entity:
+Firstly, we'll implement `SmartBrainOwner` on our entity:
 ```java
 public class MyMob extends LivingEntity implements SmartBrainOwner<MyMob>
 ```
 
-Then we'll need to return the `SmartBrainProvider `for our entity, functionally replacing the vanilla system:
+Then we'll need to return the `SmartBrainProvider` for our entity, functionally replacing the vanilla system:
 ```java
 @Override
 protected Brain.Provider<?> brainProvider() {
