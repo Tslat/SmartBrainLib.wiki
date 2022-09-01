@@ -85,10 +85,7 @@ public BrainActivityGroup<MyMob> getIdleTasks() { // These are the tasks that ru
             new SetRandomWalkTarget<>(),          // Set a random walk target to a nearby position
             new Idle<>().runFor(entity -> entity.getRandom().nextInt(30, 60)))); // Do nothing for 1.5->3 seconds
 }
-```
 
-
-```java
 @Override
 public BrainActivityGroup<MyMob> getFightTasks() { // These are the tasks that handle fighting
      return BrainActivityGroup.fightTasks(
@@ -96,3 +93,8 @@ public BrainActivityGroup<MyMob> getFightTasks() { // These are the tasks that h
          new AnimatableMeleeAttack<>(0)); // Melee attack the target if close enough
 }
 ```
+
+And that's it! We have a basic functioning entity that walks around randomly and fights players!
+We can then add more behaviours if we want to do additional actions.
+
+The order of behaviours and sensors are both deterministic, so the order that you enter them in matters.
