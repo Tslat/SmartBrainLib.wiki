@@ -52,7 +52,47 @@ Let's add a couple basic sensors. For most basic entities, you'll only need two:
 public List<ExtendedSensor<MyMob>> getSensors() {
     return ObjectArrayList.of(
         new NearbyLivingEntitySensor<>(), // This tracks nearby entities
-        new HurtBySensor()                // This tracks the last damage source and attacker
+        new HurtBySensor<>()                // This tracks the last damage source and attacker
     );
+}
+```
+
+That's it! This keeps track of all nearby living entities for use later, as well as who hit us last. It's that simple
+
+## Adding Behaviours
+Now that we have some sensors, we'll add some behaviours to make use of the memories, and make our mob actually do something.
+
+SBL pre-prepares a couple activity types by default since most entities use them. You're free to ignore them and use `handleAdditionalBrainSetup` if you want, but for the most part you should only really need to use the builtin activity methods.
+
+We'll use the builtin activity methods here:
+```java
+@Override
+public BrainActivityGroup<MyMob> getCoreTasks() { // These are the tasks that run all the time (usually)
+    return BrainActivityGroup.coreTasks(
+        new LookAtTarget<>(),                      // Have the entity turn to face and look at its current look target
+        new MoveToWalkTarget<>());                 // Walk towards the current walk target
+}
+
+@Override
+public BrainActivityGroup<MyMob> getIdleTasks() { // These are the tasks that run when the mob isn't doing anything else (usually)
+    return BrainActivityGroup.idleTasks(
+        new FirstApplicableBehaviour<MyMob>(      // Run only one of the below behaviours, trying each one in order. Include the generic type because JavaC is silly
+            new TargetOrRetaliate<>(),            // Set the attack target and walk target based on nearby entities
+            new SetPlayerLookTarget<>(),          // Set the look target for the nearest player
+            new SetRandomLookTarget<>()),         // Set a random look target
+        new SetWalkTargetToAttackTarget<>(),      // Set the walk target to the attack target
+        new OneRandomBehaviour<>(                 // Run a random task from the below options
+            new SetRandomWalkTarget<>(),          // Set a random walk target to a nearby position
+            new Idle<>().runFor(entity -> entity.getRandom().nextInt(30, 60)))); // Do nothing for 1.5->3 seconds
+}
+```
+
+
+```java
+@Override
+public BrainActivityGroup<MyMob> getFightTasks() { // These are the tasks that handle fighting
+     return BrainActivityGroup.fightTasks(
+         new StopAttackingIfTargetInvalid<>(target -> !target.isAlive() || target instanceof Player && ((Player)target).isCreative()), // Cancel fighting if the target is no longer valid
+         new AnimatableMeleeAttack<>(0)); // Melee attack the target if close enough
 }
 ```
