@@ -15,20 +15,20 @@ These are replications of vanilla sensor classes, but using ExtendedSensor and o
 
 | Class Name | Vanilla Class Name | Description |
 | ------------- | ------------- |
-| AxolotlSpecificSensor | AxolotlAttackablesSensor | Sensor specific to Axolotls. Handles hostility and targets
-| FrogSpecificSensor |
-| HoglinSpecificSensor |
-| HurtBySensor |
-| InWaterSensor |
-| ItemTemptingSensor |
-| NearbyAdultSensor |
-| NearbyGolemSensor |
-| NearbyHostileSensor |
-| NearbyLivingEntitySensor |
-| NearbyPlayersSensor |
-| NearestHomeSensor |
-| NearestItemSensor |
-| PiglinBruteSpecificSensor |
-| PiglinSpecificSensor |
-| SecondaryPoiSensor |
-| WardenSpecificSensor |
+| AxolotlSpecificSensor | AxolotlAttackablesSensor | Sensor specific to Axolotls. Handles hostility and targets |
+| FrogSpecificSensor |  |  |
+| HoglinSpecificSensor |  |  |
+| HurtBySensor |  |  |
+| InWaterSensor |  |  |
+| ItemTemptingSensor |  |  |
+| NearbyAdultSensor |  |  |
+| NearbyGolemSensor |  |  |
+| NearbyHostileSensor |  |  |
+| NearbyLivingEntitySensor |  |  |
+| NearbyPlayersSensor |  |  |
+| NearestHomeSensor |  |  |
+| NearestItemSensor |  |  |
+| PiglinBruteSpecificSensor |  |  |
+| PiglinSpecificSensor |  |  |
+| SecondaryPoiSensor |  |  |
+| WardenSpecificSensor |  |  |
