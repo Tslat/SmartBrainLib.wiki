@@ -33,3 +33,12 @@ These are replications of vanilla sensor classes, but using ExtendedSensor and o
 | PiglinSpecificSensor | PiglinSpecificSensor | Specific to Piglins. Sets just about all the memories Piglins use |
 | SecondaryPoiSensor |  | Specific to Villagers, sets the `SECONDARY_JOB_SITE` memory based on nearby POIs and the villager's profession |
 | WardenSpecificSensor | WardenEntitySensor | Sets the `NEAREST_ATTACKABLE` memory based on the `NEAREST_LIVING_ENTITIES` memory contents, prioritising players |
+
+## SBL Sensors
+These are sensors added by SBL itself
+
+| Class Name | Description |
+| ------------- | ------------- |
+| GenericAttackTargetSensor | Sets the `NEAREST_ATTACKABLE` memory based on visible nearby entities. |
+| IncomingProjectilesSensor | Detects incoming in-flight projectiles and sets the `INCOMING_PROJECTILES` memory |
+| UnreachableTargetSensor | Sets the `TARGET_UNREACHABLE` memory based on how long the entity has been unable to reach its target. |
