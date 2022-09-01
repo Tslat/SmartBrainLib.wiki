@@ -49,3 +49,7 @@ public class InLavaSensor<E extends LivingEntity> extends PredicateSensor<E, E> 
     }
 }
 ```
+
+That's it!
+
+For using the sensor, see [Making an Entity With SmartBrainLib](https://github.com/Tslat/SmartBrainLib/wiki/Making-an-Entity-With-SmartBrainLib)
