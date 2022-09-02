@@ -1,5 +1,14 @@
 SmartBrainLib is a library designed to expand and optimise the Brain system in Minecraft.
 
+## Contents
+- [Why?](https://github.com/Tslat/SmartBrainLib/wiki/About#why)
+  - [Efficiency](https://github.com/Tslat/SmartBrainLib/wiki/About#efficiency)
+  - [Over-Abstraction](https://github.com/Tslat/SmartBrainLib/wiki/About#over-abstraction)
+  - [Extensibility](https://github.com/Tslat/SmartBrainLib/wiki/About#extensibility)
+  - [Usability](https://github.com/Tslat/SmartBrainLib/wiki/About#usability)
+- [The Solution](https://github.com/Tslat/SmartBrainLib/wiki/About#the-solution)
+- [When would I use SBL?](https://github.com/Tslat/SmartBrainLib/wiki/About#when-would-i-use-sbl)
+
 ## Why?
 The Brain system in Minecraft is an incredibly useful and powerful AI system for Minecraft entities. It's functionally superior to the goal system in just about every way, and allows mod authors to combine much more complex entity behaviours without needing to store a slew of additional variables in the entity's class, and re-writing goals repeatedly to support niche uses.
 
