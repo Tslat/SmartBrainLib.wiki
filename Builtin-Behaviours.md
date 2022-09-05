@@ -42,4 +42,7 @@ These are custom behaviours added by SBL itself
 ### Miscellaneous Behaviours
 | Class Name | Description |
 | ------------- | ------------- |
-|  |  |
+| AvoidSun | Sets the entity's path navigator to avoid the sun if it's day time and the entity isn't wearing a hat. Used for skeletons & zombies |
+| CustomBehaviour | A behaviour module that does nothing on its own, and simply allows a custom callback to be defined at instantiation. Useful for simple specific behaviours |
+| Idle | Do nothing. |
+
