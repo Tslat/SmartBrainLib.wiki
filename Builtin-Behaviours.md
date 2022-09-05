@@ -45,4 +45,5 @@ These are custom behaviours added by SBL itself
 | AvoidSun | Sets the entity's path navigator to avoid the sun if it's day time and the entity isn't wearing a hat. Used for skeletons & zombies |
 | CustomBehaviour | A behaviour module that does nothing on its own, and simply allows a custom callback to be defined at instantiation. Useful for simple specific behaviours |
 | Idle | Do nothing. |
+| ReactToUnreachableTarget | Runs a callback when the entity has been unable to reach its target for a customisable number of ticks. |
 
