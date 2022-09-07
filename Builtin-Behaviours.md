@@ -38,7 +38,8 @@ These are custom behaviours added by SBL itself
 ### Target Behaviours
 | Class Name | Description | Configurability |
 | ------------- | ------------- | ------------- |
-| SetAttackTarget | Sets the current attack ATTACK_TARGET memory based on the NEAREST_ATTACKABLE memory | * The predicate to check for valid targets <br>* The target finding function |
+| SetAttackTarget | Sets the ATTACK_TARGET memory based on the NEAREST_ATTACKABLE memory | * The predicate to check for valid targets <br>* The target finding function |
+| SetPlayerLookTarget | Sets the LOOK_TARGET memory based on the NEAREST_PLAYERS memory | * The predicate to check for valid players |
 
 ### Miscellaneous Behaviours
 | Class Name | Description | Configurability |
