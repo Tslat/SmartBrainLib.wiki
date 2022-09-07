@@ -20,10 +20,10 @@ These are custom behaviours added by SBL itself
 ### Attack Behaviours
 | Class Name | Description | Configurability |
 | ------------- | ------------- | ------------- |
-| AnimatableMeleeAttack |  |  |
-| AnimatableRangedAttack |  |  |
-| BowAttack |  |  |
-| ConditionlessAttack |  |  |
+| AnimatableMeleeAttack | Performs a melee attack and a _swing_ aimed at the current ATTACK_TARGET if within melee range | * The interval in which the entity should be able to attack |
+| AnimatableRangedAttack | Performs a ranged attack and a _swing_ aimed at the current ATTACK_TARGET | * The interval in which the entity should be able to attack <br>* The radius in which the entity should be able to fire on targets |
+| BowAttack | Extension of AnimatableRangedAttack, but specific for timing and handling a bow ||
+| ConditionlessAttack | Arbitrarily executes a _swing_ and sets the ATTACK_COOLING_DOWN memory regardless of whether the entity has a target or not | * The interval in which the entity should be able to perform the attack <br>* Whether the entity should require an attack target or not <br>* The callback to run when activating |
 
 ### Look Behaviours
 | Class Name | Description | Configurability |
