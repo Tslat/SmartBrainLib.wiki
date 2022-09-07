@@ -2,6 +2,7 @@
 ***
 - [Home](https://github.com/Tslat/SmartBrainLib/wiki)
 - [About](https://github.com/Tslat/SmartBrainLib/wiki/About)
+- [Brains vs Goals](https://github.com/Tslat/SmartBrainLib/wiki/Brains-vs-Goals)
 - [Getting Started](https://github.com/Tslat/SmartBrainLib/wiki/Getting-Started)
 - [Contributions](https://github.com/Tslat/SmartBrainLib/wiki/Contributions)
 
