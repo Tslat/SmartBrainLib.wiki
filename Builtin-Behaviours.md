@@ -20,22 +20,31 @@ These are custom behaviours added by SBL itself
 ### Attack Behaviours
 | Class Name | Description | Configurability |
 | ------------- | ------------- | ------------- |
-|  |  |
+| AnimatableMeleeAttack |  |  |
+| AnimatableRangedAttack |  |  |
+| BowAttack |  |  |
+| ConditionlessAttack |  |  |
 
 ### Look Behaviours
 | Class Name | Description | Configurability |
 | ------------- | ------------- | ------------- |
-|  |  |
+| LookAtTarget |  |  |
 
 ### Move Behaviours
 | Class Name | Description | Configurability |
 | ------------- | ------------- | ------------- |
-|  |  |
+| AvoidEntity |  |  |
+| EscapeSun |  |  |
+| FleeTarget |  |  |
+| MoveToWalkTarget |  |  |
+| StrafeTarget |  |  |
+| WalkOrRunToWalkTarget |  |  |
 
 ### Path Behaviours
 | Class Name | Description | Configurability |
 | ------------- | ------------- | ------------- |
-|  |  |
+| SetRandomWalkTarget |  |  |
+| SetWalkTargetToAttackTarget |  |  |
 
 ### Target Behaviours
 | Class Name | Description | Configurability |
