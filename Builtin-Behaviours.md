@@ -28,7 +28,7 @@ These are custom behaviours added by SBL itself
 ### Look Behaviours
 | Class Name | Description | Configurability |
 | ------------- | ------------- | ------------- |
-| LookAtTarget |  |  |
+| LookAtTarget | Looks at the current LOOK_TARGET memory value ||
 
 ### Move Behaviours
 | Class Name | Description | Configurability |
@@ -43,8 +43,8 @@ These are custom behaviours added by SBL itself
 ### Path Behaviours
 | Class Name | Description | Configurability |
 | ------------- | ------------- | ------------- |
-| SetRandomWalkTarget |  |  |
-| SetWalkTargetToAttackTarget |  |  |
+| SetRandomWalkTarget | Sets the WALK_TARGET memory to a random nearby pathable position | * The radius of the search for nearby positions <br>* The movespeed modifier for when the entity follows the path |
+| SetWalkTargetToAttackTarget | Sets the WALK_TARGET and LOOK_TARGET memories to the current ATTACK_TARGET memory value | * The movespeed modifier for when the entity follows the path |
 
 ### Target Behaviours
 | Class Name | Description | Configurability |
@@ -57,8 +57,8 @@ These are custom behaviours added by SBL itself
 ### Miscellaneous Behaviours
 | Class Name | Description | Configurability |
 | ------------- | ------------- | ------------- |
-| AvoidSun | Sets the entity's path navigator to avoid the sun if it's day time and the entity isn't wearing a hat. Used for skeletons & zombies | None |
+| AvoidSun | Sets the entity's path navigator to avoid the sun if it's day time and the entity isn't wearing a hat. Used for skeletons & zombies ||
 | CustomBehaviour | A behaviour module that does nothing on its own, and simply allows a custom callback to be defined at instantiation. Useful for simple specific behaviours | * The callback to run when activating |
-| Idle | Do nothing. | None |
+| Idle | Do nothing. ||
 | ReactToUnreachableTarget | Runs a callback when the entity has been unable to reach its target for a customisable number of ticks. | * The number of ticks to wait before activating <br>* The callback to run when activating |
 
