@@ -1,4 +1,5 @@
 SmartBrainLib comes pre-packaged with a number of ExtendedBehaviour implementations for use.
+Each behaviour's customisability is in addition to any customisability of its super classes.
 
 Vanilla does have its own behaviour classes, but it is not recommended to use them unless specifically required.
 
@@ -7,7 +8,7 @@ These are the base classes for SBL Behaviours. These generally don't do anything
 
 | Class Name | Description | Configurability |
 | ------------- | ------------- | ------------- |
-| ExtendedBehaviour | Base sensor class for all SBL Behaviours. |  |
+| ExtendedBehaviour | Base sensor class for all SBL Behaviours. | * A callback to run when the task is starting <br>* A callback to run when the task is stopping <br>* How long the behaviour should run for at maximum <br>* How long the behaviour should cooldown between uses <br>* The additional condition to pass to activate |
 | DelayedBehaviour | A behaviour implementation that contains a secondary function that runs after a period of ticks. |
 | GroupBehaviour | A base behaviour class that is for sub-behaviours that handle groups of behaviours. Acts as a functional replacement to vanilla's GateBehavior |  |
 | FirstApplicableBehaviour | A group behaviour that attempts to run each sub-behaviour in order, until one succeeds. |  |
