@@ -1,5 +1,7 @@
 SmartBrainLib comes pre-packaged with a number of ExtendedBehaviour implementations for use.
 
+Vanilla does have its own behaviour classes, but it is not recommended to use them unless specifically required.
+
 ## Base Behaviour Classes
 These are the base classes for SBL Behaviours. These generally don't do anything on their own, and are just abstract superclasses for actual behaviours.
 
@@ -38,8 +40,10 @@ These are custom behaviours added by SBL itself
 ### Target Behaviours
 | Class Name | Description | Configurability |
 | ------------- | ------------- | ------------- |
-| SetAttackTarget | Sets the ATTACK_TARGET memory based on the NEAREST_ATTACKABLE memory | * The predicate to check for valid targets <br>* The target finding function |
-| SetPlayerLookTarget | Sets the LOOK_TARGET memory based on the NEAREST_PLAYERS memory | * The predicate to check for valid players |
+| SetAttackTarget | Sets the ATTACK_TARGET memory based on the NEAREST_ATTACKABLE memory | * The predicate to check for a valid target <br>* The target finding function |
+| SetPlayerLookTarget | Sets the LOOK_TARGET memory based on the NEAREST_PLAYERS memory | * The predicate to check for a valid player |
+| SetRandomLookTarget | Sets the LOOK_TARGET memory based on a random nearby position | * The chance to run the behaviour <br>* The provider to determine the amount of time to look for |
+| TargetOrRetaliate | Sets the ATTACK_TARGET memory based on on a list of potential target sources in priority order | * The predicate to check for a valid target <br>* The memory module to prioritise finding a target from |
 
 ### Miscellaneous Behaviours
 | Class Name | Description | Configurability |
