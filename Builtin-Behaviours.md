@@ -33,12 +33,12 @@ These are custom behaviours added by SBL itself
 ### Move Behaviours
 | Class Name | Description | Configurability |
 | ------------- | ------------- | ------------- |
-| AvoidEntity |  |  |
-| EscapeSun |  |  |
-| FleeTarget |  |  |
-| MoveToWalkTarget |  |  |
-| StrafeTarget |  |  |
-| WalkOrRunToWalkTarget |  |  |
+| AvoidEntity | Moves the entity away from nearby applicable entities if they are close enough | * The predicate to determine if the entity should be avoided <br>* The distance an avoided entity should be allowed before retreating <br>* The distance away from the avoided entity before stopping running away <br>* The movespeed modifier for when running away |
+| EscapeSun | Sets the WALK_TARGET memory to a safe position if caught in the sun | The movespeed modifier for when the entity follows the path |
+| FleeTarget | Runs away from the current ATTACK_TARGET | * The max distance to attempt to flee to <br>* The movespeed modifier for when the entity runs away |
+| MoveToWalkTarget | Moves to the current WALK_TARGET memory value, noting the CANT_REACH_WALK_TARGET_SINCE memory value if applicable ||
+| StrafeTarget | Evasively strafe side to side whilst facing the ATTACK_TARGET memory value | * The predicate to determine when the entity should stop strafing <br>* The distance the entity should attempt to keep away from its target <br>* The movespeed modifier for when the entity strafes |
+| WalkOrRunToWalkTarget | Same as MoveToWalkTarget, but sets the _sprinting_ entity flag if the movespeed modifier for the current path is > 1 ||
 
 ### Path Behaviours
 | Class Name | Description | Configurability |
