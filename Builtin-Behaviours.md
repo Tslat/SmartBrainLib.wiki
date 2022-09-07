@@ -13,37 +13,38 @@ These are the base classes for SBL Behaviours. These generally don't do anything
 
 ## SBL Behaviours
 These are custom behaviours added by SBL itself
+**NOTE:** The below descriptions are based on the behaviours' default settings. Most of these functionalities can be tweaked or changed dynamically with their various configurable options.
 
 ### Attack Behaviours
-| Class Name | Description |
-| ------------- | ------------- |
+| Class Name | Description | Configurability |
+| ------------- | ------------- | ------------- |
 |  |  |
 
 ### Look Behaviours
-| Class Name | Description |
-| ------------- | ------------- |
+| Class Name | Description | Configurability |
+| ------------- | ------------- | ------------- |
 |  |  |
 
 ### Move Behaviours
-| Class Name | Description |
-| ------------- | ------------- |
+| Class Name | Description | Configurability |
+| ------------- | ------------- | ------------- |
 |  |  |
 
 ### Path Behaviours
-| Class Name | Description |
-| ------------- | ------------- |
+| Class Name | Description | Configurability |
+| ------------- | ------------- | ------------- |
 |  |  |
 
 ### Target Behaviours
-| Class Name | Description |
-| ------------- | ------------- |
-|  |  |
+| Class Name | Description | Configurability |
+| ------------- | ------------- | ------------- |
+| SetAttackTarget | Sets the current attack ATTACK_TARGET memory based on the NEAREST_ATTACKABLE memory | * The predicate to check for valid targets <br>* The target finding function |
 
 ### Miscellaneous Behaviours
-| Class Name | Description |
-| ------------- | ------------- |
-| AvoidSun | Sets the entity's path navigator to avoid the sun if it's day time and the entity isn't wearing a hat. Used for skeletons & zombies |
-| CustomBehaviour | A behaviour module that does nothing on its own, and simply allows a custom callback to be defined at instantiation. Useful for simple specific behaviours |
-| Idle | Do nothing. |
-| ReactToUnreachableTarget | Runs a callback when the entity has been unable to reach its target for a customisable number of ticks. |
+| Class Name | Description | Configurability |
+| ------------- | ------------- | ------------- |
+| AvoidSun | Sets the entity's path navigator to avoid the sun if it's day time and the entity isn't wearing a hat. Used for skeletons & zombies | None |
+| CustomBehaviour | A behaviour module that does nothing on its own, and simply allows a custom callback to be defined at instantiation. Useful for simple specific behaviours | * The callback to run when activating |
+| Idle | Do nothing. | None |
+| ReactToUnreachableTarget | Runs a callback when the entity has been unable to reach its target for a customisable number of ticks. | * The number of ticks to wait before activating <br>* The callback to run when activating |
 
