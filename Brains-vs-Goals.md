@@ -17,6 +17,13 @@ To make things easier, I'll break it down into comparative sections.
 ## Capability
 The simplest and most prominent benefit of the brain system is that it's just downright more powerful than the goals system. By that I mean you can do a lot more with it, making more complex interactive AI and feedback-response loops and functionality, and incorporate more data sets and information streams than will ever be reasonably possible with the goals system.
 
-This is primarily due to a few key factors:
+This is primarily due to several key factors:
 
-1. Behaviours are designed with one function in mind. No more complex multi-facet goals that handle multiple things at once causing conflicts and limiting usability. You can can add in and tweak
+1. Behaviours are designed with one function in mind. No more complex multi-facet goals that handle multiple things at once causing conflicts and limiting usability. You can can add in and tweak additional behaviours with little concern for strange and inexplicable conflicts.
+2. While goals primarily action-lock other goals with the Flags system (MOVE, LOOK, TARGET, etc), behaviours utilise a dynamic memory-state lock system. Behaviours operate based on whether their conditions are met, rather than whether an arbitrary flag has been marked.
+3. Memories are an all-encompassing data storage facility that allow for an entity to arbitrarily keep track of any data it needs to, without needing to rely on more and more in-entity variables and data points.
+4. Interactivity of behaviours means that behaviours work together, and collectively work together with sensor input. This is as opposed to goals, where goals are isolated and do their own thing, with little regard for any other goals.
+5. Behaviours have multiple layers of prioritisation, allowing for deeper customisation and ordering of behaviours, as opposed to the single integer that goals use.
+6. Brains have a built-in memory persistence system. This is an optional (and SBL disables this by default for performance reasons) feature, but when enabled it allows your entity to save the state of its memories through restarts and unloads automatically. This is a very powerful tool that is often overlooked when comparing brains to goals.
+
+## Configurability
