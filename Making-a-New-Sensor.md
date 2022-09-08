@@ -6,6 +6,12 @@ While making a sensor, it's important to note the design philosophy of the brain
 1. A sensor should be designed to fill one function only.
 2. A sensor should not perform any actions on the entity besides settings/clearing/checking memories.
 
+### Sharing
+If your sensor is generic enough that it could be feasibly used on different entities or by other people, consider sharing it to SBL so that it can be bundled and other people who use SBL can make use of it!
+Either make a [PR](https://github.com/Tslat/SmartBrainLib/pulls) with the new sensor, or create an [issue](https://github.com/Tslat/SmartBrainLib/issues) linking to its source in your mod with permission to use it.
+
+The more we build up the library, the better!
+
 ## Making a Sensor
 Sensors have two components:
 1. The SensorType
@@ -18,6 +24,8 @@ The SensorType is a factory method registered via `DeferredRegister` on the `SEN
 The sensor class is the actual functional sensor your entity uses. Your entity is given an instance of it, which then performs the scanning operations.
 
 All sensors must extend one of the base `ExtendedSensor` classes [SBL provides](https://github.com/Tslat/SmartBrainLib/tree/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/sensor), must provide the `SensorType`, and the list of memory types the sensor uses.
+
+You can see what each of the base classes do on the [builtin sensors page](https://github.com/Tslat/SmartBrainLib/wiki/Builtin-Sensors)
 
 Let's make a new sensor that detects whether the entity is in lava or not:
 ```java
