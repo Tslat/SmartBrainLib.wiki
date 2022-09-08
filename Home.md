@@ -4,6 +4,13 @@
 A brain library for Minecraft mods, aimed at overhauling the brain system and significantly increasing its efficiency, usability, and extensibility
 ***
 
+# Getting Started With Brains
+New to the brain system in general?
+Have a read through [How do brains work?](https://github.com/Tslat/SmartBrainLib/wiki/How-do-Brains-Work)
+Then if you want, have a read through [Brains vs goals](https://github.com/Tslat/SmartBrainLib/wiki/Brains-vs-Goals)
+Then head over to [Getting started](https://github.com/Tslat/SmartBrainLib/wiki/Getting-Started)
+And finally to [Making an entity with SBL](https://github.com/Tslat/SmartBrainLib/wiki/Making-an-Entity-With-SmartBrainLib)
+
 # Installation
 See: [Getting Started](https://github.com/Tslat/SmartBrainLib/wiki/Getting-Started)
 
