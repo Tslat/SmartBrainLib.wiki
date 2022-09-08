@@ -34,11 +34,15 @@ public class SetRandomAttackTarget<E extends LivingEntity> extends ExtendedBehav
     // Allow for setting the target predicate dynamically
     public SetRandomAttackTarget<E> targetPredicate(Predicate<? extends LivingEntity> predicate) {
         this.targetPredicate = predicate;
+
+        return this;
     }
 
     // Allow for setting the can attack predicate dynamically
     public SetRandomAttackTarget<E> canTargetPredicate(Predicate<E> predicate) {
         this.canTargetPredicate = predicate;
+
+        return this;
     }
 
     @Override
