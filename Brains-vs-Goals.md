@@ -27,3 +27,10 @@ This is primarily due to several key factors:
 6. Brains have a built-in memory persistence system. This is an optional (and SBL disables this by default for performance reasons) feature, but when enabled it allows your entity to save the state of its memories through restarts and unloads automatically. This is a very powerful tool that is often overlooked when comparing brains to goals.
 
 ## Configurability
+Configurability is one of the most important requirements of a good AI system, and yet weirdly the goals system has almost none of it. At most with goals you'll get few primitive constructor parameters that's supposed to act as configuration for an entire goal, but anyone who's used this knows it just doesn't cut it.
+
+Usually you just end up re-implementing the goal entirely in your own class with new logic, which in itself is usually inflexible and just specifically coded to the task at hand.
+
+It might just be me, but this sounds like a really backwards way of doing AI.
+
+Contrast this with the brain system, where behaviours and sensors are innately configurable to their core, with numerous dynamically configurable options and callbacks, and you immediately begin to see where a lot of the power comes from.
