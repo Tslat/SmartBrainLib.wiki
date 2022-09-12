@@ -34,3 +34,27 @@ Usually you just end up re-implementing the goal entirely in your own class with
 It might just be me, but this sounds like a really backwards way of doing AI.
 
 Contrast this with the brain system, where behaviours and sensors are innately configurable to their core, with numerous dynamically configurable options and callbacks, and you immediately begin to see where a lot of the power comes from.
+These builtin configuration options mean that you can vary a mob's AI greatly with only a few minor changes, with no additional need to change entire classes or goals, potentially risking breaking other mobs in the process.
+
+## Usability
+This point is a bit of a 'two sides of the same coin' situation. At their core, goals are rather simplistic and easy to use. You just pick a goal that does what you want, list it in order you want it to be considered, and you're done. Your entire AI is done in 10 lines of code and everyone's happy.
+
+But then it just.. ends there. There's no more usability options, expanding on a mob's AI often involves changing entire blocks of code to make goals compatible, configuring them is confusing and tedious, and trying to understand how they work at face value is often frustration-inducing.
+
+Because of the compartmentalised design philosophy of behaviours, after a short learning curve they become very easy and intuitive to use. Simply insert the behaviour segment you wish to perform in the position you want to prioritise it, and configure with any additional changes you want to make, and you're done. If you want to make adjustments, all you need to do is drag it to a different position in the list or change one of its configurations, and you're done.
+This design almost turns AI into a plug-and-play, where you just insert behaviours wherever you want them and let it fly.
+
+## Efficiency
+One of the most important areas of modding in Minecraft is efficiency. We all understand the pain of players struggling to get the game to run well, especially with large numbers of mods and creatures.
+
+Goals are actually quite efficient, for what they are. They're not an inherently inefficient system, and their minimalist approach lends itself well to lightweight operation.
+That being said, we can actually take it even further, whilst still offering the benefits of the brain system.
+
+With the memory module system that the brain uses, we now have the powerful ability to cache memories of all sorts. This can be as simple as single boolean, or as complex as entire lists of entities.
+This means that in key areas such as nearby entity seeking, we can have a single check every dozen ticks (or slower!), done _once_ for all behaviours to use. We no longer have every individual goal sweeping for entities every other tick, using them, then dumping them immediately. We can make use of an already efficiently managed memory system which has done the work for us!
+
+The tradeoff to this however is that at its core, the brain system is less efficient than the goal system. It has more work going on in the background, and that costs CPU time. Vanilla doesn't do a very good job optimising this, opting to frequently iterate over collections not designed for iteration, refusing to sub-set collections to save iteration loops, and wastefully wrapping objects in other objects to solve problems that didn't need to solve.
+
+Luckily, SBL resolves that and brings operation time significantly lower, allowing the brain system to actually compete with the goal system for efficiency, and in places with complex AI (bosses?), even beat out goals entirely in the efficiency arena.
+
+Crazy!
