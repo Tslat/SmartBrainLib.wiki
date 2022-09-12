@@ -58,3 +58,27 @@ The tradeoff to this however is that at its core, the brain system is less effic
 Luckily, SBL resolves that and brings operation time significantly lower, allowing the brain system to actually compete with the goal system for efficiency, and in places with complex AI (bosses?), even beat out goals entirely in the efficiency arena.
 
 Crazy!
+
+## Extensibility
+Lastly, and arguably most importantly; the extensibility of the AI system.
+
+Goals essentially have no extensibility whatsoever. If you want to make tweaks to a goal you effectively have to make an entirely new goal. If you want to inject additional functionality into an existing goal, you have to make an entirely new one. If you want to modify the conditions of a goal, you need to make an entirely new one.
+
+See the trend?
+
+SBL's brain system makes all of this incredibly easy.
+Brains in general operate in such a way that making tweaks is usually as simple as appending a single method call to your behaviour's instantiation, right in your entity's class.
+Injecting additional functionality is the same, as is modifying the conditions of entry for behaviours.
+
+The inherent nature of a compartmentalised AI system means that it's incredibly easy and simple to extend the functionality of the system, without substantial additional work. Cut back significantly on entirely new classes and rewriting of entire chunks of code, and replace it with simple method calls.
+
+Grouping behaviours is as simple as inserting them as a child of one of the parent group behaviours, which also have all the same extensibility functions on their own.
+
+Everything becomes vastly more powerful, with less work!
+
+# Afterword
+Unfortunately it's really hard to demonstrate these comparisons without going into deep detail, usually in code.
+I don't expect everyone will see the benefit of the brain system, or even come to terms with how it works in place of the traditional goals system, and that's ok.
+If you decide that the library or the brain system isn't for you, that's totally ok. The goals system does still work, it does its job, and it'll likely be there for a while to come.
+
+For those of us who have seen the new way, I hope you enjoy the power and benefits it offers.
