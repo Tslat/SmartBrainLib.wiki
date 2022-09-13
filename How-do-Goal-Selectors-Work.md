@@ -31,10 +31,32 @@ The control flags can be similarly removed via `GoalSelector#enableControlFlag`.
 Every second tick (starting on the 1st tick of the mob), in the mob's `serverAiStep` method, both goal selectors will have their `tick` method called.
 
 The goal selector then does the following, in this order:
-1. Loop over all goals. If the goal is running and either contains a control flag that has been disabled or the goal returns false to `canContinueToUse`, stop the goal via calling `stop`
-2. Loop over all currently running goals (even if they had been stopped in #1). If the goal returns false to `isRunning`; remove the control flag that goal is responsible for so that other goals can take its place
-3. Loop over all goals. If the goal is not currently running and doesn't contain a control flag that has been disabled and returns true to `canUse` and either doesn't use any control flags that currently running goals also use or the currently running goal with a matching flag returns true to `isInterruptible` or has a lower priority (higher value); start the goal via `start`, and stop any other goals that had matching control flags via `stop`.
+1. Loop over all goals. Stop any goal via calling `stop` if the goal meets the below criteria:
+    - The goal is currently running, **and**;
+    - The goal either:
+        - Uses a control flag that has been disabled in the selector, **or**;
+        - Returns false to `canContinueToUse`
+2. Loop over all currently running goals (even if they had been stopped in #1). If the goal's wrapper returns false to `isRunning` (I.E. the goal is stopped); remove the control flag that goal is responsible for so that other goals can take its place
+3. Loop over all goals. If the goal meets the below conditions, start the goal via `start`, and stop any other goals that had matching control flags via `stop`:
+    - The goal wrapper returns false to `isRunning` (I.E. the goal is stopped), **and**;
+    - The goal doesn't use a control flag that has been disabled, **and**;
+    - The goal returns true to `canUse`, **and**;
+    - The goal either:
+        - Doesn't use any control flags that currently running goals also use, **or**;
+        - All currently running goals that use control flags that the goal also uses return true to `isInterruptible` and have a higher priority value than the goal
 4. Loop over all goals. If the goal is running, tick it via `tick`
 
 Every other tick (starting on the 2nd tick of the mob), both goal selectors instead have their `tickRunningGoals` method called directly, but with a slight change. In this tick, only goals that return true in their `requiresUpdateEveryTick` method will be ticked. 
 Functionally this means that goals will only tick every second tick if `requiresUpdateEveryTick` returns true. This is done to reduce CPU cost of goals.
+
+# Additional
+There are a few additional things to note about goal selectors.
+
+### Adding and Removing Goals
+GoalSelectors can have goals dynamically added or removed via `addGoal` and `removeGoal` respectively. 
+Add goal is a simple addition to the current goals set in the selector.
+Remove goal loops over all goals in the selector and checks for reference parity (I.E. must be the same instance of the goal you're trying to remove), stopping it if it's currently running, then looping again and removing it.
+
+### WrappedGoals
+When a goal is added to the goalselector's goals set, it is first wrapped in an instance of `WrappedGoal`. This is a simple wrapper class that passes on most of the goal's functional methods, and additionally containing the goal's priority.
+This doesn't really impact modders much, but it is worth noting that the `isRunning` method that the goalselector uses is part of this wrapper class, and not the goal itself.
