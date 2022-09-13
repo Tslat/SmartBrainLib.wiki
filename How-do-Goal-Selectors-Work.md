@@ -14,11 +14,11 @@ You can add additional goal selectors if you wish, but you will need to tick the
 
 Goal selectors are instantiated in the entity's constructor, with the goals added in the `registerGoals` method, which is called at the end of the Mob constructor
 
-## Priorities
+### Priorities
 When adding a goal to a goal selector, it is paired with an `int` priority value. This value effectively declares your intended 'prioritisation' of goals when it comes to interrupting one that is running. It does not affect the order in which the goal is ticked or checked. 
 The only place it is used is when attempting to interrupt an existing running goal with another one yet to start. When this is happening, the goal with the _lowest_ value will be prioritised.
 
-## Flags
+### Flags
 Flags are the functional marking system of goal selectors that tell the selector what kind of functionality the goal handles. There are only four options available: `MOVE`, `LOOK`, `JUMP`, `TARGET`.
 A goal can set any combination (or none) of these flags as relevant to itself via the `setFlags` method, in the constructor of the goal.
 Interestingly, these flags actually serve two different purposes simultaneously:
@@ -67,4 +67,4 @@ This doesn't really impact modders much, but it is worth noting that the `isRunn
 
 ### Goal Iteration
 When the goal selector loops over goals for starting/stopping/ticking, the iteration order is in order of **insertion**. This means that setting a lower priority _does not_ mean that your goal will be ticked first.
-There is no native way to insert a goal to be iterated before any other, so if you are adding a goal after instantiation of the entity, you can guarantee your goal will be checked more or less last.
+There is no native way to insert a goal to be iterated before any other after the initial instantiation of the selector, so if you are adding a goal after instantiation of the entity, you can guarantee your goal will be checked more or less last.
