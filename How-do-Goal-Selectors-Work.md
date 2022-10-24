@@ -50,7 +50,7 @@ The goal selector then does the following, in this order:
         - All currently running goals that use control flags that the goal also uses return true to `isInterruptible` and have a higher priority value than the goal
 4. Loop over all goals. If the goal is running, tick it via `tick`
 
-Every other tick (starting on the 2nd tick of the mob), both goal selectors instead have their `tickRunningGoals` method called directly, but with a slight change. In this tick, only goals that return true in their `requiresUpdateEveryTick` method will be ticked. 
+Every other tick (starting on the 2nd tick of the mob if the mob's numeric ID is an even number), both goal selectors instead have their `tickRunningGoals` method called directly. In this tick, only goals that return true in their `requiresUpdateEveryTick` method will be ticked. 
 Functionally this means that goals will only tick every second tick if `requiresUpdateEveryTick` returns true. This is done to reduce CPU cost of goals.
 
 # Additional
