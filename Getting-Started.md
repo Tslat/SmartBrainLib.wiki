@@ -17,8 +17,7 @@ repositories {
 }
 
 dependencies {
-    implementation fg.deobf("curse.maven:smartbrainlib-661293:3970841")
-    compileOnly fg.deobf("curse.maven:smartbrainlib-661293:3970842")
+    implementation fg.deobf("curse.maven:smartbrainlib-661293:4192817-sources-4192818")
 }
 ```
 
@@ -37,7 +36,7 @@ dependencies {
 [[dependencies.mymodid]]
     modId="smartbrainlib"
     mandatory=true
-    versionRange="[1.2,)"
+    versionRange="[1.7,)"
     ordering="NONE"
     side="SERVER"
 ```
