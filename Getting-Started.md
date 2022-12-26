@@ -17,7 +17,7 @@ repositories {
 }
 
 dependencies {
-    implementation fg.deobf("curse.maven:smartbrainlib-661293:4192817-sources-4192818")
+    implementation fg.deobf("curse.maven:smartbrainlib-661293:4264032-sources-4264033")
 }
 ```
 
