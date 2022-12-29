@@ -11,6 +11,6 @@ Before we get into that, we need to cover a few specifics of the sub-components 
 
 ## Sensors and SensorTypes
 
-# Behaviours
+## Behaviours
 
-# Activities
+## Activities
