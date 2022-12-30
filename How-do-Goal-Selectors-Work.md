@@ -75,7 +75,6 @@ flowchart TD
     subgraph GoalSelector.tick
         subgraph Step-1
         A5(Loop over GoalSelector.availableGoals) --> B5[WrappedGoal.isRunning?]
-        B5 -.-> C5[!WrappedGoal.canContinueToUse?]
         end
 
         subgraph Step-2
@@ -98,13 +97,13 @@ flowchart TD
     A6(Loop over GoalSelector.activeGoals) --> B6[WrappedGoal.isRunning?]
     end
 
-    A --> |If Entity.tickCount + Entity.id is odd| A6
+    A --> |If Entity.tickCount + Entity.id is odd| GoalSelector.tickRunningGoals
     A --> |If first tick or Entity.tickCount + Entity.id is even| GoalSelector.tick
-    B5 -.-> GoalSelector.goalContainsAnyFlags
-    C5 -.-> B
+    B5 -.-> |If GoalSelector.goalContainsAnyFlags for disabledFlags| B
+    B5 -.-> |If !WrappedGoal.canContinueToUse| B
     GoalSelector.goalContainsAnyFlags -.-> B
     L5 --> |For matching goal in GoalSelector.lockedFlags| B
-    GoalSelector.tick --> GoalSelector.tickRunningGoals
+    Step-3 --> GoalSelector.tickRunningGoals
     GoalSelector.goalCanBeReplacedForAllFlags --> WrappedGoal.canBeReplacedBy
     GoalSelector.tickRunningGoals -.-> |Called by GoalSelector.tick?| C
     GoalSelector.tickRunningGoals -.-> |WrappedGoal.requiresUpdateEveryTick?| C
