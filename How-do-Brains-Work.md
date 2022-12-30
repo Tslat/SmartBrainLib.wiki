@@ -60,3 +60,9 @@ Activities are something that don't have an equivalent in goals, which makes the
 All behaviours in the brain system are wrapped in an Activity. This is to say that the brain itself doesn't actually run _behaviours_, instead it runs _activities_, which contain behaviours.
 
 Activities act as categories for the brain to run, allowing for an additional layer of complexity and configurability. Activities can have memories associated with them as pre-requisites, timers and schedules associated with them, their own priority levels, and more.
+
+# Usage
+
+# Operation
+
+# Additional
