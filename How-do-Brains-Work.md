@@ -2,6 +2,7 @@ Brains operate in a very different manner to Goals and GoalSelectors. They are a
 Because of this, an entirely different set of understanding.
 
 SmartBrainLib does rework some of how the brain works internally, but for the most part the actual mechanics were kept the same to retain parity with vanilla.
+
 This page will attempt to cover the mechanics of brains as agnostically as possible, but some areas that differ specifically in SmartBrainLib will have to be covered only vaguely so as to support both vanilla and SBL's functionality in one description.
 
 # An Overview
@@ -9,11 +10,15 @@ Before we get into that, we need to cover a few specifics of the sub-components 
 
 ## Ideology
 In general, brains operate in a different fashion to goals. With goals, each individual one handles its own internal variable management, and utilises everything in its own way. This leads to easy to work with classes, because everything is just self-contained and easy to look at.
+
 This has the rather major downside however of goals not being able to share information and actions.
+
 Because they are self-contained, each goal has to re-retrieve and re-process any information required, and with only minimal inter-goal communication (via flags), there's a pretty serious limitation.
 
 Brains do not work like this. All parts of the brain system work together as a whole, to produce the intended result. 
+
 Behaviours have their own compartmentalised function, as do sensors and memories.
+
 It's important to note this because using the brain system like the goals system will ultimately end up wasting most of the system's potential.
 
 ## Sensors and SensorTypes
@@ -51,5 +56,7 @@ For simple creatures, this may be a little overkill - but it should quickly beco
 
 ## Activities
 Activities are something that don't have an equivalent in goals, which makes them particularly interesting.
+
 All behaviours in the brain system are wrapped in an Activity. This is to say that the brain itself doesn't actually run _behaviours_, instead it runs _activities_, which contain behaviours.
+
 Activities act as categories for the brain to run, allowing for an additional layer of complexity and configurability. Activities can have memories associated with them as pre-requisites, timers and schedules associated with them, their own priority levels, and more.
