@@ -53,6 +53,64 @@ The goal selector then does the following, in this order:
 Every other tick (starting on the 2nd tick of the mob if the mob's numeric ID is an even number), both goal selectors instead have their `tickRunningGoals` method called directly. In this tick, only goals that return true in their `requiresUpdateEveryTick` method will be ticked. 
 Functionally this means that goals will only tick every second tick if `requiresUpdateEveryTick` returns true. This is done to reduce CPU cost of goals.
 
+## Flowchart
+```mermaid
+flowchart TD
+    A{Mob.serverAiStep}
+    B(WrappedGoal.stop)
+    C(WrappedGoal.tick)
+
+    subgraph GoalSelector.goalCanBeReplacedForAllFlags
+    A2(Loop over WrappedGoal.getFlags) --> B2[Get goal from flag->goal map]
+    end
+    
+    subgraph GoalSelector.goalContainsAnyFlags
+    A3(Loop over WrappedGoal.getFlags) --> B3[Flag set contains matching flag?]
+    end
+
+    subgraph WrappedGoal.canBeReplacedBy
+    A4[WrappedGoal.isInterruptible?] -.-> B4[WrappedGoal.getPriority lower than matched goal?]
+    end
+
+    subgraph GoalSelector.tick
+        subgraph Step-1
+        A5(Loop GoalSelector.availableGoals) --> B5[WrappedGoal.isRunning?]
+        B5 -.-> C5[!WrappedGoal.canContinueToUse?]
+        end
+
+        subgraph Step-2
+        D5(Loop GoalSelector.lockedFlags) --> E5[!WrappedGoal.isRunning?]
+        E5 -.-> F5(Remove from GoalSelector.lockedFlags)
+        end
+
+        subgraph Step-3
+        G5(Loop GoalSelector.availableGoals) --> H5[!WrappedGoal.isRunning?]
+        H5 -.-> |For GoalSelector.disabledFlags| I5[!GoalSelector.goalContainsAnyFlags?]
+        I5 -.-> |For GoalSelector.lockedFlags| J5[GoalSelector.goalCanBeReplacedForAllFlags?]
+        J5 -.-> K5[WrappedGoal.canUse?]
+        K5 -.-> L5(Loop WrappedGoal.getFlags)
+        L5 --> M5(Add new goal to GoalSelector.lockedFlags)
+        K5 -.-> N5(WrappedGoal.start)
+        end
+    end
+
+    subgraph GoalSelector.tickRunningGoals
+    A6(Loop over GoalSelector.activeGoals) --> B6[WrappedGoal.isRunning?]
+    end
+
+    A --> |If Entity.tickCount + Entity.id is odd| A6
+    A --> |If first tick or Entity.tickCount + Entity.id is even| GoalSelector.tick
+    B5 -.-> GoalSelector.goalContainsAnyFlags
+    C5 -.-> B
+    GoalSelector.goalContainsAnyFlags -.-> B
+    L5 --> |For matching goal in GoalSelector.lockedFlags| B
+    GoalSelector.tick --> GoalSelector.tickRunningGoals
+    GoalSelector.goalCanBeReplacedForAllFlags --> WrappedGoal.canBeReplacedBy
+    GoalSelector.tickRunningGoals -.-> |Called by GoalSelector.tick?| C
+    GoalSelector.tickRunningGoals -.-> |WrappedGoal.requiresUpdateEveryTick?| C
+    Step-1 --> Step-2 --> Step-3
+```
+
 # Additional
 There are a few additional things to note about goal selectors.
 
