@@ -32,5 +32,19 @@ There's really not much to memories to talk about. MemoryModuleType is the regis
 One important thing to note however is that brains can only store **one** memory of a given MemoryModuleType at any given time.
 
 ## Behaviours
+Behaviours are the functional/acting component of the brain system. These are the modules that actually make the entity _do_ something. They are distinct from goals in that behaviours only do one thing at a time, instead of an entire set of actions.
+
+For example, while MeleeAttackGoal handles checking the target, finding a path, moving on that path, checking for melee reach and then attacking, a behaviour only does one of those things at a time. This allows for behaviours to stack on top of each other and be used much more efficiently.
+
+In comparison to MeleeAttackGoal, the following behaviours could be involved:
+1. TargetOrRetaliate checks and sets the attack target
+2. SetWalkTargetToAttackTarget tells the entity to move to the attack target
+3. WalkOrRunToWalkTarget determines the path and moves the entity to the walk target
+4. AnimatableMeleeAttack swings at the target when it's within melee range.
+
+This may seem like a lot in comparison to one simple goal - but it's important to note that because of the way this works, all of these behaviours can then be split up and used elsewhere. 
+TargetOrRetaliate will handle the target regardless of what attack the entity might be using.
+WalkOrRunToWalkTarget will handle movement regardless of whether the entity is attacking or not.
+And so on. For simple creatures, this may be a little overkill - but it should quickly become apparent just how powerful this can be in contrast to traditional goals.
 
 ## Activities
