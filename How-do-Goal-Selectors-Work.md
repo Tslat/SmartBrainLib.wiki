@@ -74,21 +74,21 @@ flowchart TD
 
     subgraph GoalSelector.tick
         subgraph Step-1
-        A5(Loop GoalSelector.availableGoals) --> B5[WrappedGoal.isRunning?]
+        A5(Loop over GoalSelector.availableGoals) --> B5[WrappedGoal.isRunning?]
         B5 -.-> C5[!WrappedGoal.canContinueToUse?]
         end
 
         subgraph Step-2
-        D5(Loop GoalSelector.lockedFlags) --> E5[!WrappedGoal.isRunning?]
+        D5(Loop over GoalSelector.lockedFlags) --> E5[!WrappedGoal.isRunning?]
         E5 -.-> F5(Remove from GoalSelector.lockedFlags)
         end
 
         subgraph Step-3
-        G5(Loop GoalSelector.availableGoals) --> H5[!WrappedGoal.isRunning?]
+        G5(Loop over GoalSelector.availableGoals) --> H5[!WrappedGoal.isRunning?]
         H5 -.-> |For GoalSelector.disabledFlags| I5[!GoalSelector.goalContainsAnyFlags?]
         I5 -.-> |For GoalSelector.lockedFlags| J5[GoalSelector.goalCanBeReplacedForAllFlags?]
         J5 -.-> K5[WrappedGoal.canUse?]
-        K5 -.-> L5(Loop WrappedGoal.getFlags)
+        K5 -.-> L5(Loop over WrappedGoal.getFlags)
         L5 --> M5(Add new goal to GoalSelector.lockedFlags)
         K5 -.-> N5(WrappedGoal.start)
         end
