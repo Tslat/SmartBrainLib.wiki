@@ -7,9 +7,24 @@ This page will attempt to cover the mechanics of brains as agnostically as possi
 # A Quick Overview
 Before we get into that, we need to cover a few specifics of the sub-components of brains:
 
-## Memories and MemoryModuleTypes
+## Ideology
+In general, brains operate in a different fashion to goals. With goals, each individual one handles its own internal variable management, and utilises everything in its own way. This leads to easy to work with classes, because everything is just self-contained and easy to look at.
+This has the rather major downside however of goals not being able to share information and actions.
+Because they are self-contained, each goal has to re-retrieve and re-process any information required, and with only minimal inter-goal communication (via flags), there's a pretty serious limitation.
+
+Brains do not work like this. All parts of the brain system work together as a whole, to produce the intended result. 
+Behaviours have their own compartmentalised function, as do sensors and memories.
+It's important to note this because using the brain system like the goals system will ultimately end up wasting most of the system's potential.
 
 ## Sensors and SensorTypes
+Sensors are the 'sensory input' of the brain system. They are the functional object that serve a specific purpose of gathering information from the world, such as nearby entities, the last entity to hurt the brain owner, nearby players, nearby blocks, and more.
+The gathered and processed data is then stored in memories for other sensors or behaviours to act upon.
+
+The sensor ticks much more slowly than behaviours (usually once per second or so), which allows them to put much less computational strain on the server.
+
+SensorTypes are the 'registry object' and factory of sensors. They are simply a registration mechanism and do not serve much purpose beyond containing a poorly implemented factory method.
+
+## Memories and MemoryModuleTypes
 
 ## Behaviours
 
