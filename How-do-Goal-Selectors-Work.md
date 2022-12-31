@@ -89,7 +89,7 @@ flowchart TD
         J5 -.-> K5[WrappedGoal.canUse?]
         K5 -.-> L5(Loop over WrappedGoal.getFlags)
         L5 --> M5(Add new goal to GoalSelector.lockedFlags)
-        K5 -.-> |For goal being looped over| N5(WrappedGoal.start)
+        K5 -.-> N5(WrappedGoal.start)
         end
     end
 
