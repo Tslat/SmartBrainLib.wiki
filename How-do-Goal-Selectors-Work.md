@@ -101,11 +101,11 @@ flowchart TD
     A --> |If first tick or Entity.tickCount + Entity.id is even| GoalSelector.tick
     B5 -.-> |If GoalSelector.goalContainsAnyFlags for disabledFlags| B
     B5 -.-> |If !WrappedGoal.canContinueToUse| B
-    GoalSelector.goalContainsAnyFlags -.-> B
     L5 --> |For matching goal in GoalSelector.lockedFlags| B
     Step-3 --> GoalSelector.tickRunningGoals
     J5 <--> GoalSelector.goalCanBeReplacedForAllFlags
     I5 <--> GoalSelector.goalContainsAnyFlags
+    J5 -.-> |For existing goal| B
     GoalSelector.goalCanBeReplacedForAllFlags --> WrappedGoal.canBeReplacedBy
     GoalSelector.tickRunningGoals -.-> |Called by GoalSelector.tick?| C
     GoalSelector.tickRunningGoals -.-> |WrappedGoal.requiresUpdateEveryTick?| C
