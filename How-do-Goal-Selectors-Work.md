@@ -89,7 +89,7 @@ flowchart TD
         J5 -.-> K5[WrappedGoal.canUse?]
         K5 -.-> L5(Loop over WrappedGoal.getFlags)
         L5 --> M5(Add new goal to GoalSelector.lockedFlags)
-        K5 -.-> N5(WrappedGoal.start)
+        K5 -.-> |For goal being looped over| N5(WrappedGoal.start)
         end
     end
 
@@ -105,7 +105,7 @@ flowchart TD
     Step-3 --> GoalSelector.tickRunningGoals
     J5 <--> GoalSelector.goalCanBeReplacedForAllFlags
     I5 <--> GoalSelector.goalContainsAnyFlags
-    J5 -.-> |For existing goal| B
+    J5 -.-> |For matching goal in GoalSelector.lockedFlags| B
     GoalSelector.goalCanBeReplacedForAllFlags --> WrappedGoal.canBeReplacedBy
     GoalSelector.tickRunningGoals -.-> |Called by GoalSelector.tick?| C
     GoalSelector.tickRunningGoals -.-> |WrappedGoal.requiresUpdateEveryTick?| C
