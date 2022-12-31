@@ -105,7 +105,7 @@ flowchart TD
     Step-3 --> GoalSelector.tickRunningGoals
     J5 <--> GoalSelector.goalCanBeReplacedForAllFlags
     I5 <--> GoalSelector.goalContainsAnyFlags
-    J5 -.-> |For matching goal in GoalSelector.lockedFlags| B
+    J5 -.-> B
     GoalSelector.goalCanBeReplacedForAllFlags --> WrappedGoal.canBeReplacedBy
     GoalSelector.tickRunningGoals -.-> |Called by GoalSelector.tick?| C
     GoalSelector.tickRunningGoals -.-> |WrappedGoal.requiresUpdateEveryTick?| C
