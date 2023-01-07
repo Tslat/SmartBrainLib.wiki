@@ -77,9 +77,9 @@ To that end, it welcomes contributions of new behaviours, under the following re
 
 1. The behaviour should be generic enough that it is viably useful for more than one entity.
 2. The behaviour should be designed to fill one function only. A behaviour that finds a new position to walk to should not also start walking there, for example.
-3. The behaviour should, at a minimum, extend [ExtendedBehaviour](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/behaviour/ExtendedBehaviour.java), or one of its sub-classes.
+3. The behaviour should, at a minimum, extend [ExtendedBehaviour](https://github.com/Tslat/SmartBrainLib/blob/1.19.3/Common/src/main/java/net/tslat/smartbrainlib/api/core/behaviour/ExtendedBehaviour.java), or one of its sub-classes.
 4. The behaviour class should be code-documented to explain what it does and any defaults for configurable settings. Configuration methods should be documented to explain what they are configuring. It is not required to document the actual functioning code of the behaviour.
-5. The behaviour should be placed into one of the sub-packages of the [api/core/behaviour/custom package](https://github.com/Tslat/SmartBrainLib/tree/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/behaviour/custom)
+5. The behaviour should be placed into one of the sub-packages of the [api/core/behaviour/custom package](https://github.com/Tslat/SmartBrainLib/tree/1.19.3/Common/src/main/java/net/tslat/smartbrainlib/api/core/behaviour/custom)
 
 ## New Sensors
 SBL tries to include as many generic sensors as possible, so that users need to create as few custom sensors as possible.
@@ -88,13 +88,13 @@ To that end, it welcomes contributions of new sensors, under the following requi
 1. The sensor should be generic enough that it is viably useful for more than one entity.
 2. The sensor should be designed to fill one function only.
 3. The sensor should not perform any actions on the entity besides settings/clearing/checking memories.
-4. The sensor should, at a minimum, extend [ExtendedSensor](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/sensor/ExtendedSensor.java), or one of its sub-classes.
+4. The sensor should, at a minimum, extend [ExtendedSensor](https://github.com/Tslat/SmartBrainLib/blob/1.19.3/Common/src/main/java/net/tslat/smartbrainlib/api/core/sensor/ExtendedSensor.java), or one of its sub-classes.
 5. The sensor class should be code-documented to explain what it does and any defaults for configurable settings. Configuration methods should be documented to explain what they are configuring. It is not required to document the actual functioning code of the sensor.
-6. The sensor should be placed into the [api/core/sensor/custom package](https://github.com/Tslat/SmartBrainLib/tree/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/sensor/custom)
-7. The sensor should be registered in [SBLSensors](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/registry/SBLSensors.java)
+6. The sensor should be placed into the [api/core/sensor/custom package](https://github.com/Tslat/SmartBrainLib/tree/1.19.3/Common/src/main/java/net/tslat/smartbrainlib/api/core/sensor/custom)
+7. The sensor should be registered in [SBLSensors](https://github.com/Tslat/SmartBrainLib/blob/1.19.3/Common/src/main/java/net/tslat/smartbrainlib/registry/SBLSensors.java)
 
 ## New Memory Types
 1. The memory module should be generic enough that it is viably useful for more than one entity.
 2. The memory module should be plainly named, and avoid using shortcut/contracted words.
 3. The memory module should not replace an existing suitable memory module present in MemoryModuleTypes or SBLMemoryTypes.
-2. The memory module should be registered in [SBLMemoryTypes](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/registry/SBLMemoryTypes.java)
+2. The memory module should be registered in [SBLMemoryTypes](https://github.com/Tslat/SmartBrainLib/blob/1.19.3/Common/src/main/java/net/tslat/smartbrainlib/registry/SBLMemoryTypes.java)
