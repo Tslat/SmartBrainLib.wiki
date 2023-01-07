@@ -16,7 +16,7 @@ The more we build up the library, the better!
 ### Making a Behaviour
 Behaviours are very simple to create, and only have a single component; the behaviour class itself.
 
-All behaviours should extend one of the base `ExtendedBehaviour` classes [SBL provides](https://github.com/Tslat/SmartBrainLib/tree/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/behaviour).
+All behaviours should extend one of the base `ExtendedBehaviour` classes [SBL provides](https://github.com/Tslat/SmartBrainLib/tree/1.19.3/Common/src/main/java/net/tslat/smartbrainlib/api/core/behaviour).
 
 You can see what each of the base behaviour classes do on the [builtin behaviours page](https://github.com/Tslat/SmartBrainLib/wiki/Builtin-Behaviours)
 
