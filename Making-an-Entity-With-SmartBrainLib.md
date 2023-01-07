@@ -8,7 +8,7 @@ Now we can do it all neatly in the entity class!
 ### Examples
 Here's a couple examples of entities using SmartBrainLib:
 * [AoA Elite Smash](https://github.com/Tslat/Advent-Of-Ascension/blob/1.19/source/content/entity/boss/smash/EliteSmashEntity.java) - A complex boss monster with phases, multiple attack patterns and reactive AI
-* [SBLSkeleton](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/example/SBLSkeleton.java) - A faithful recreation of the vanilla Skeleton, using SmartBrainLib
+* [SBLSkeleton](https://github.com/Tslat/SmartBrainLib/blob/1.19.3/Common/src/main/java/net/tslat/smartbrainlib/example/SBLSkeleton.java) - A faithful recreation of the vanilla Skeleton, using SmartBrainLib
 
 ## Setup
 Firstly, we'll implement `SmartBrainOwner` on our entity:
