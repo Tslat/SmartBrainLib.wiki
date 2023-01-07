@@ -18,12 +18,12 @@ Sensors have two components:
 2. The Sensor instance
 
 ### The SensorType
-The SensorType is a factory method registered via `DeferredRegister` on the `SENSOR_TYPES` registry. See the [SBLSensors](https://github.com/Tslat/SmartBrainLib/blob/1.19-forge/src/main/java/net/tslat/smartbrainlib/registry/SBLSensors.java) registry for examples
+The SensorType is a factory method registered via `DeferredRegister` on the `SENSOR_TYPES` registry. See the [SBLSensors](https://github.com/Tslat/SmartBrainLib/blob/1.19.3/Common/src/main/java/net/tslat/smartbrainlib/registry/SBLSensors.java) registry for examples
 
 ### The Sensor Class
 The sensor class is the actual functional sensor your entity uses. Your entity is given an instance of it, which then performs the scanning operations.
 
-All sensors must extend one of the base `ExtendedSensor` classes [SBL provides](https://github.com/Tslat/SmartBrainLib/tree/1.19-forge/src/main/java/net/tslat/smartbrainlib/api/core/sensor), must provide the `SensorType`, and the list of memory types the sensor uses.
+All sensors must extend one of the base `ExtendedSensor` classes [SBL provides](https://github.com/Tslat/SmartBrainLib/tree/1.19.3/Common/src/main/java/net/tslat/smartbrainlib/api/core/sensor), must provide the `SensorType`, and the list of memory types the sensor uses.
 
 You can see what each of the base classes do on the [builtin sensors page](https://github.com/Tslat/SmartBrainLib/wiki/Builtin-Sensors)
 
