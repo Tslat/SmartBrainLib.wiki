@@ -1,9 +1,5 @@
 To get SBL working in your dev environment, you'll need to do the following:
 
-SmartBrainLib doesn't host on a dedicated maven server, so we'll use CurseMaven for dependencies.
-To use CurseMaven, follow the instructions they provide:
-[https://www.cursemaven.com/](https://www.cursemaven.com/)
-
 1. Add the library to your dependencies
 
 You will want to add both the library jar **and** the sources jar to your project for usability
@@ -11,13 +7,22 @@ You will want to add both the library jar **and** the sources jar to your projec
 Example usage:
 ```groovy
 repositories {
-    maven {
-        url "https://cursemaven.com"
-    }
+	maven {
+		name = "SmartBrainLib (SBL) Maven Repo"
+		url = "https://repo.repsy.io/mvn/tslat/smartbrainlib"
+	}
 }
 
+### Forge:
 dependencies {
-    implementation fg.deobf("curse.maven:smartbrainlib-661293:4264032-sources-4264033")
+	implementation fg.deobf("net.tslat.smartbrainlib:SmartBrainLib-forge-${project.minecraft_version}:${project.sbl_version}")
+	// Example: implementation fg.deobf("net.tslat.smartbrainlib:SmartBrainLib-forge-1.19.3:1.8.1")
+}
+
+### Fabric:
+dependencies {
+	modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-${project.minecraft_version}:${project.sbl_version}"
+	// Example: modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-1.19.3-1.8.1"
 }
 ```
 
@@ -36,7 +41,7 @@ dependencies {
 [[dependencies.mymodid]]
     modId="smartbrainlib"
     mandatory=true
-    versionRange="[1.7,)"
+    versionRange="[1.8,)"
     ordering="NONE"
     side="SERVER"
 ```
