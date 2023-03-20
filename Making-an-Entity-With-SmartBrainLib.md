@@ -80,7 +80,6 @@ public BrainActivityGroup<MyMob> getIdleTasks() { // These are the tasks that ru
             new TargetOrRetaliate<>(),            // Set the attack target and walk target based on nearby entities
             new SetPlayerLookTarget<>(),          // Set the look target for the nearest player
             new SetRandomLookTarget<>()),         // Set a random look target
-        new SetWalkTargetToAttackTarget<>(),      // Set the walk target to the attack target
         new OneRandomBehaviour<>(                 // Run a random task from the below options
             new SetRandomWalkTarget<>(),          // Set a random walk target to a nearby position
             new Idle<>().runFor(entity -> entity.getRandom().nextInt(30, 60)))); // Do nothing for 1.5->3 seconds
@@ -89,7 +88,8 @@ public BrainActivityGroup<MyMob> getIdleTasks() { // These are the tasks that ru
 @Override
 public BrainActivityGroup<MyMob> getFightTasks() { // These are the tasks that handle fighting
      return BrainActivityGroup.fightTasks(
-         new StopAttackingIfTargetInvalid<>(target -> !target.isAlive() || target instanceof Player && ((Player)target).isCreative()), // Cancel fighting if the target is no longer valid
+         new InvalidateAttackTarget<>(target -> !target.isAlive() || target instanceof Player && ((Player)target).isCreative()), // Cancel fighting if the target is no longer valid
+         new SetWalkTargetToAttackTarget<>(),      // Set the walk target to the attack target
          new AnimatableMeleeAttack<>(0)); // Melee attack the target if close enough
 }
 ```
