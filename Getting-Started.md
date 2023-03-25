@@ -9,7 +9,7 @@ Example usage:
 repositories {
 	maven {
 		name = "SmartBrainLib (SBL) Maven Repo"
-		url = "https://repo.repsy.io/mvn/tslat/smartbrainlib"
+		url = "https://dl.cloudsmith.io/public/tslat/sbl/maven/"
 	}
 }
 ```
@@ -18,15 +18,17 @@ repositories {
 ```groovy
 dependencies {
 	implementation fg.deobf("net.tslat.smartbrainlib:SmartBrainLib-forge-${project.minecraft_version}:${project.sbl_version}")
-	// Example: implementation fg.deobf("net.tslat.smartbrainlib:SmartBrainLib-forge-1.19.3:1.8.1")
+	// Example: implementation fg.deobf("net.tslat.smartbrainlib:SmartBrainLib-forge-1.19.4:1.9")
 }
 ```
 
-### Fabric:
+### Fabric/Quilt:
 ```groovy
 dependencies {
 	modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-${project.minecraft_version}:${project.sbl_version}"
-	// Example: modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-1.19.3:1.8.1"
+	// Example: modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-1.19.4:9"
+	modImplementation "net.tslat.smartbrainlib:SmartBrainLib-common-${project.minecraft_version}:${project.sbl_version}"
+	// Example: modImplementation "net.tslat.smartbrainlib:SmartBrainLib-common-1.19.4:9"
 }
 ```
 
