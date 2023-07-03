@@ -88,7 +88,7 @@ public BrainActivityGroup<MyMob> getIdleTasks() { // These are the tasks that ru
 @Override
 public BrainActivityGroup<MyMob> getFightTasks() { // These are the tasks that handle fighting
      return BrainActivityGroup.fightTasks(
-         new InvalidateAttackTarget<>(target -> !target.isAlive() || target instanceof Player && ((Player)target).isCreative()), // Cancel fighting if the target is no longer valid
+         new InvalidateAttackTarget<>(), // Cancel fighting if the target is no longer valid
          new SetWalkTargetToAttackTarget<>(),      // Set the walk target to the attack target
          new AnimatableMeleeAttack<>(0)); // Melee attack the target if close enough
 }
