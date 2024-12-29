@@ -1,5 +1,8 @@
 SBL is open to [pull requests](https://github.com/Tslat/SmartBrainLib/pulls) and always looking for contributions of custom behaviours, sensors, and memory types. The more we can build up from the community, the more that will be available to other users.
 
+Breaking change-PRs may not be implemented and may instead be recreated in development branches, if required.
+If your PR does not need to be a breaking change, it should be designed as an in-place change instead (such as by using and documenting `deprecated` annotations)
+
 Note that custom implementations should follow the same style as the existing ones, so take a look at existing similar classes before submitting your PR.
 
 ## Contents
