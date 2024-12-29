@@ -18,7 +18,7 @@ repositories {
 ```groovy
 dependencies {
 	implementation fg.deobf("net.tslat.smartbrainlib:SmartBrainLib-forge-${project.minecraft_version}:${project.sbl_version}")
-	// Example: implementation fg.deobf("net.tslat.smartbrainlib:SmartBrainLib-forge-1.19.4:1.9")
+	// Example: implementation fg.deobf("net.tslat.smartbrainlib:SmartBrainLib-forge-1.21.1:1.16.1")
 }
 ```
 
@@ -26,7 +26,7 @@ dependencies {
 ```groovy
 dependencies {
 	modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-${project.minecraft_version}:${project.sbl_version}"
-	// Example: modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-1.19.4:1.9"
+	// Example: modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-1.21.1.4:1.16.1"
 }
 ```
 
@@ -45,7 +45,7 @@ dependencies {
 [[dependencies.mymodid]]
     modId="smartbrainlib"
     mandatory=true
-    versionRange="[1.8,)"
+    versionRange="[1.16,)"
     ordering="NONE"
     side="SERVER"
 ```
