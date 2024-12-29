@@ -14,6 +14,14 @@ repositories {
 }
 ```
 
+### NeoForge:
+```groovy
+dependencies {
+	implementation "net.tslat.smartbrainlib:SmartBrainLib-neoforge-${project.minecraft_version}:${project.sbl_version}"
+	// Example: implementation "net.tslat.smartbrainlib:SmartBrainLib-neoforge-1.21.1:1.16.1"
+}
+```
+
 ### Forge:
 ```groovy
 dependencies {
@@ -22,7 +30,7 @@ dependencies {
 }
 ```
 
-### Fabric/Quilt:
+### Fabric:
 ```groovy
 dependencies {
 	modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-${project.minecraft_version}:${project.sbl_version}"
