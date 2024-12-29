@@ -2,8 +2,6 @@ To get SBL working in your dev environment, you'll need to do the following:
 
 1. Add the library to your dependencies
 
-You will want to add both the library jar **and** the sources jar to your project for usability
-
 Example usage:
 ```groovy
 repositories {
