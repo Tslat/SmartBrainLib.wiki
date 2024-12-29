@@ -35,7 +35,7 @@ dependencies {
 ![image](https://www.jetbrains.com/idea/guide/static/40efdab3c82d9d9e97917c3a1b0a44d4/c2d13/load-gradle-changes.png)
 
 
-3. Regen runs in your IDE
+3. (If on Forge) Regen runs in your IDE
 
 ![unknown](https://user-images.githubusercontent.com/7098525/187797330-58e31375-65c1-471f-8aab-ae2f22826caa.png)
 
