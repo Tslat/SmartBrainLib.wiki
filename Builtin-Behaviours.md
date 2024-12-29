@@ -10,9 +10,13 @@ These are the base classes for SBL Behaviours. These generally don't do anything
 | ------------- | ------------- | ------------- |
 | ExtendedBehaviour | Base sensor class for all SBL Behaviours. | * A callback to run when the task is starting <br>* A callback to run when the task is stopping <br>* How long the behaviour should run for at maximum <br>* How long the behaviour should cooldown between uses <br>* The additional condition to pass to activate |
 | DelayedBehaviour | A behaviour implementation that contains a secondary function that runs after a period of ticks. | * The callback to run when activating the delayed function <br>* The delay before activating the delayed function |
+| HeldBehaviour| A behaviour implementation that continues running `tick` once started, keeping an active running time counter ||
+| RepeatingBehaviour | A behaviour implementation that wraps a child behaviour, automatically restarting it when it ends. | * When to stop repeating <br>* Optionally, how many times to repeat for |
 | GroupBehaviour | A base behaviour class that is for sub-behaviours that handle groups of behaviours. Acts as a functional replacement to vanilla's GateBehavior ||
 | FirstApplicableBehaviour | A group behaviour that attempts to run each sub-behaviour in order, until one succeeds. ||
 | OneRandomBehaviour | A group behaviour that attempts to run each sub-behaviour in a random order, until one succeeds. ||
+| SequentialBehaviour | A group behaviour that attempts to run each sub-behaviour in order, returning to the first once the entire list has been traversed | * A short-circuit predicate to early cancel the entire run |
+| AllApplicableBehaviours | A group behaviour that attempts to run each sub-behaviour in order. This is typically used for grouping behaviours together for easier condition-handling ||
 
 ## SBL Behaviours
 These are custom behaviours added by SBL itself
