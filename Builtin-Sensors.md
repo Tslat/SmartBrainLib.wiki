@@ -42,3 +42,5 @@ These are sensors added by SBL itself
 | GenericAttackTargetSensor | Sets the `NEAREST_ATTACKABLE` memory based on visible nearby entities. |
 | IncomingProjectilesSensor | Detects incoming in-flight projectiles and sets the `INCOMING_PROJECTILES` memory |
 | UnreachableTargetSensor | Sets the `TARGET_UNREACHABLE` memory based on how long the entity has been unable to reach its target. |
+| NearbyBlocksSensor | Sets the `NEARBY_BLOCKS` memory based on matching blocks within a defined radius |
+| NearbyItemsSensor | Sets the `NEARBY_ITEMS` memory based on matching item entities within a defined radius |
