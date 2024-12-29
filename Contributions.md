@@ -45,7 +45,7 @@ public static void method() {
 }
 ```
 
-**Early-return negative checks**
+**Guard Clauses**
 ```java
 public static void healIfOnServer(Level level, LivingEntity entity) {
     if (level.isClientSide())
