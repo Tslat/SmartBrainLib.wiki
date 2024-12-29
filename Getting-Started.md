@@ -26,7 +26,7 @@ dependencies {
 ```groovy
 dependencies {
 	modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-${project.minecraft_version}:${project.sbl_version}"
-	// Example: modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-1.21.1.4:1.16.1"
+	// Example: modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-1.21.1:1.16.1"
 }
 ```
 
