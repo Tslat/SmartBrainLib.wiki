@@ -24,7 +24,7 @@ This is primarily due to several key factors:
 3. Memories are an all-encompassing data storage facility that allow for an entity to arbitrarily keep track of any data it needs to, without needing to rely on more and more in-entity variables and data points.
 4. Interactivity of behaviours means that behaviours work together, and collectively work together with sensor input. This is as opposed to goals, where goals are isolated and do their own thing, with little regard for any other goals.
 5. Behaviours have multiple layers of prioritisation, allowing for deeper customisation and ordering of behaviours, as opposed to the single integer that goals use.
-6. Brains have a built-in memory persistence system. This is an optional (and SBL disables this by default for performance reasons) feature, but when enabled it allows your entity to save the state of its memories through restarts and unloads automatically. This is a very powerful tool that is often overlooked when comparing brains to goals.
+6. Behaviours and Sensors all work together in a brain, sharing their data and operating as parts of a whole. This allows for significantly less wasted work from fully-independent functionality like goals.
 
 ## Configurability
 Configurability is one of the most important requirements of a good AI system, and yet weirdly the goals system has almost none of it. At most with goals you'll get few primitive constructor parameters that's supposed to act as configuration for an entire goal, but anyone who's used this knows it just doesn't cut it.
