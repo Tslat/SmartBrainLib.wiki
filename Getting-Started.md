@@ -5,9 +5,16 @@ To get SBL working in your dev environment, you'll need to do the following:
 Example usage:
 ```groovy
 repositories {
-	maven {
-		name = "SmartBrainLib (SBL) Maven Repo"
-		url = "https://dl.cloudsmith.io/public/tslat/sbl/maven/"
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = 'SmartBrainLib'
+				url = 'https://dl.cloudsmith.io/public/tslat/sbl/maven/'
+			}
+		}
+		filter { 
+			includeGroup('net.tslat.smartbrainlib')
+		}
 	}
 }
 ```
