@@ -5,41 +5,41 @@ To get SBL working in your dev environment, you'll need to do the following:
 Example usage:
 ```groovy
 repositories {
-	exclusiveContent {
-		forRepository {
-			maven {
-				name = 'SmartBrainLib'
-				url = 'https://dl.cloudsmith.io/public/tslat/sbl/maven/'
-			}
-		}
-		filter { 
-			includeGroup('net.tslat.smartbrainlib')
-		}
-	}
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = 'SmartBrainLib'
+                url = 'https://dl.cloudsmith.io/public/tslat/sbl/maven/'
+            }
+        }
+        filter { 
+            includeGroup('net.tslat.smartbrainlib')
+        }
+    }
 }
 ```
 
 ### NeoForge:
 ```groovy
 dependencies {
-	implementation "net.tslat.smartbrainlib:SmartBrainLib-neoforge-${project.minecraft_version}:${project.sbl_version}"
-	// Example: implementation "net.tslat.smartbrainlib:SmartBrainLib-neoforge-1.21.1:1.16.1"
+    implementation "net.tslat.smartbrainlib:SmartBrainLib-neoforge-${project.minecraft_version}:${project.sbl_version}"
+    // Example: implementation "net.tslat.smartbrainlib:SmartBrainLib-neoforge-1.21.1:1.16.5"
 }
 ```
 
 ### Forge:
 ```groovy
 dependencies {
-	implementation fg.deobf("net.tslat.smartbrainlib:SmartBrainLib-forge-${project.minecraft_version}:${project.sbl_version}")
-	// Example: implementation fg.deobf("net.tslat.smartbrainlib:SmartBrainLib-forge-1.21.1:1.16.1")
+    implementation fg.deobf("net.tslat.smartbrainlib:SmartBrainLib-forge-${project.minecraft_version}:${project.sbl_version}")
+    // Example: implementation fg.deobf("net.tslat.smartbrainlib:SmartBrainLib-forge-1.21.1:1.16.5")
 }
 ```
 
 ### Fabric:
 ```groovy
 dependencies {
-	modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-${project.minecraft_version}:${project.sbl_version}"
-	// Example: modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-1.21.1:1.16.1"
+    modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-${project.minecraft_version}:${project.sbl_version}"
+    // Example: modImplementation "net.tslat.smartbrainlib:SmartBrainLib-fabric-1.21.1:1.16.5"
 }
 ```
 
