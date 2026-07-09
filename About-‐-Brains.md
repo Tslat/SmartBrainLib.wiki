@@ -20,7 +20,7 @@ Memories are somewhat self-explanatory; they store information for the entity to
 The function of these is to serve as a way for the `Brain` to hold information to share between `Sensors`, `Behaviours`, and potentially any other area of the `Brain` that may need it.
 This offers benefits in both extensibility and useability, as well as efficiency.
 
-Read more about `Memories` here.
+Read more about `Memories` [here](https://github.com/Tslat/SmartBrainLib/wiki/About-%E2%80%90-Memories).
 
 ## Sensors
 Sensors are the entity's way of understanding the world around it.
@@ -31,7 +31,7 @@ Typically, a `Behaviour` will not do things such as looking for nearby entities,
 
 This allows for `Behaviours`, `Sensors`, and other parts of the brain to all share information and generally just be more clever.
 
-Read more about `Sensors` here.
+Read more about `Sensors` [here](https://github.com/Tslat/SmartBrainLib/wiki/About-%E2%80%90-Sensors).
 
 ## Behaviours
 `Behaviours` are the closest equivalent to `Goals` that the `Brain` has.
@@ -52,7 +52,7 @@ A behaviour would only usually do one of these things, working together with oth
 At a glance, this does look like a lot more effort, and compared to `Goals`, it is. However, splitting the tasks up like this allows for the brain to all cooperate as one big logic center, giving much more power and control.<br/>
 For example, now you have a singular point of control to ensure any path the entity walks to is valid or meets certain conditions, or any attack target meets certain conditions.
 
-Read more about `Behaviours` here.
+Read more about `Behaviours` [here](https://github.com/Tslat/SmartBrainLib/wiki/About-%E2%80%90-Behaviours).
 
 ## Activities
 `Activities` are something that goals don't really have an equivalent of. They act as 'groups' for `Behaviours`.
@@ -69,7 +69,7 @@ By default, the `CORE` activity is the only activity in this category.
 
 __Additional Activities__ are activities that act as the 'current' activity your entity is engaged in. Only one additional activity can be active at a time, and setting a new active activity stops the previously active one.
 
-Read more about `Activities` here.
+Read more about `Activities` [here](https://github.com/Tslat/SmartBrainLib/wiki/About-%E2%80%90-Activities).
 
 ## Schedules
 This is a less often used part of the `Brain` system.<br/>
@@ -77,4 +77,4 @@ Schedules are a somewhat abstract system that allow for `Brains` to be instructe
 
 These are typically used for entities that perform certain roles at certain times of day, such as sleeping and doing actions in a home at night, and going out into the open during the day.
 
-Read more about `Schedules` here.
+Read more about `Schedules` [here](https://github.com/Tslat/SmartBrainLib/wiki/About-%E2%80%90-Schedules).
