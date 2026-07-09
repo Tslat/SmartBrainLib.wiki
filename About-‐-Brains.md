@@ -7,7 +7,7 @@ Brains are an advanced entity-AI alternative to `Goals`.
 
 They offer more powerful, more flexible, and more efficient behaviour management than Goals in exchange for a steeper learning curve and a larger code footprint.
 
-At a high-level, Brains are comprised of the following elements:
+At a high-level, `Brains` are comprised of the following elements:
 - [Memories](#memories)
 - [Sensors](#sensors)
 - [Behaviours](#behaviours)
